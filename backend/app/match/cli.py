@@ -44,7 +44,7 @@ async def _demo_query(session) -> MatchQuery:
 
 
 def _print(query: MatchQuery, result: SearchResult) -> None:
-    print("\nClaimPilot — property match demo (synthetic data)")
+    print("\nUnclaimed Property Finder — property match demo (synthetic data)")
     print("=" * 72)
     print(f"Claimant : {query.name}")
     if query.prior_names:
@@ -89,7 +89,7 @@ async def _run(args: argparse.Namespace) -> None:
 
 def main() -> None:
     configure_logging()
-    parser = argparse.ArgumentParser(description="ClaimPilot property match demo")
+    parser = argparse.ArgumentParser(description="Unclaimed Property Finder match demo")
     parser.add_argument("--name", help="Claimant current name (default: a seeded claimant)")
     parser.add_argument("--prior", action="append", help="Prior name (repeatable)")
     parser.add_argument("--address", action="append", help="Address (repeatable)")

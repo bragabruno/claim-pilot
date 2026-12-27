@@ -4,7 +4,7 @@
 
 ## Context
 
-ClaimPilot needs both relational data (claimants, properties, claims, audit) and vector
+Unclaimed Property Finder needs both relational data (claimants, properties, claims, audit) and vector
 similarity search over state-rule chunks for RAG. We want a demo a CTO can stand up in one
 step and trust. Running a dedicated vector database (Milvus, Qdrant) means a second service,
 its own ops surface, and more moving parts than a 10-minute demo warrants. We have run Milvus

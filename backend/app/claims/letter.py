@@ -40,7 +40,7 @@ def draft_letter(
         "Each requirement above is grounded in the cited state rule, available on request.",
         "",
         "Sincerely,",
-        "ClaimPilot (demonstration)",
+        "Unclaimed Property Finder (demonstration)",
         "",
         f"— {DISCLAIMER}",
     ]

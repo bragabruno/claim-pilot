@@ -1,7 +1,7 @@
 [project]
-name = "claimpilot-backend"
+name = "unclaimed-property-finder-backend"
 version = "0.1.0"
-description = "ClaimPilot — state-aware unclaimed-property (escheatment) claim automation (demo)"
+description = "Unclaimed Property Finder — state-aware unclaimed-property (escheatment) claim automation (demo)"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi==0.115.6",

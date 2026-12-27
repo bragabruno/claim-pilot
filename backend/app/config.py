@@ -19,7 +19,7 @@ class Settings(BaseSettings):
 
     # Database
     database_url: str = (
-        "postgresql+asyncpg://claimpilot:claimpilot@localhost:5432/claimpilot"
+        "postgresql+asyncpg://propertyfinder:propertyfinder@localhost:5432/propertyfinder"
     )
 
     # LLM / embeddings (OpenAI-compatible)

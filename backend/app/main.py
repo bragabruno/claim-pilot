@@ -32,11 +32,11 @@ DISCLAIMER = (
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     configure_logging()
-    logger.info("ClaimPilot API starting")
+    logger.info("Unclaimed Property Finder API starting")
     yield
 
 
-app = FastAPI(title="ClaimPilot API", version="0.1.0", lifespan=lifespan)
+app = FastAPI(title="Unclaimed Property Finder API", version="0.1.0", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins,
@@ -51,7 +51,7 @@ app.include_router(states_router)
 
 @app.get("/")
 async def root() -> dict[str, str]:
-    return {"service": "claimpilot", "disclaimer": DISCLAIMER}
+    return {"service": "unclaimed-property-finder", "disclaimer": DISCLAIMER}
 
 
 @app.get("/healthz")
