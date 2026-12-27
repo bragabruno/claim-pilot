@@ -1,4 +1,4 @@
-"""ClaimPilot domain model (see docs/adr/0001, 0006).
+"""Unclaimed Property Finder domain model (see docs/adr/0001, 0006).
 
 Seven tables: claimant, property, state_rule_doc, rule_chunk (with embeddings), claim,
 run_trace, audit_event. Embedding dimension comes from config so the vector column is not

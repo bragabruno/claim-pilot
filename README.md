@@ -1,10 +1,10 @@
-# ClaimPilot — state-aware unclaimed-property claim automation (demo)
+# Unclaimed Property Finder — state-aware claim automation (demo)
 
 > **Demonstration system. Synthetic data. Not legal advice; does not replace official
 > state claim processes.** No real PII. State rules are illustrative and do not reflect
 > any actual state's program.
 
-ClaimPilot automates one expensive, manual slice of **unclaimed-property recovery**:
+Unclaimed Property Finder automates one expensive, manual slice of **unclaimed-property recovery**:
 matching a claimant to *escheated* property and producing the correct, **state-specific**
 document checklist and claim package — grounded in retrieved state rules, with citations,
 and with a visible human-review guardrail whenever confidence is low.

@@ -1,1 +1,1 @@
-"""ClaimPilot backend — state-aware unclaimed-property (escheatment) claim automation (demo)."""
+"""Unclaimed Property Finder backend — state-aware claim (escheatment) automation (demo)."""

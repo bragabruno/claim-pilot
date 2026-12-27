@@ -12,7 +12,7 @@ cd "$ROOT"
 
 echo "==> Starting Postgres + pgvector"
 docker compose up -d db
-until [ "$(docker inspect -f '{{.State.Health.Status}}' claimpilot-db 2>/dev/null)" = "healthy" ]; do
+until [ "$(docker inspect -f '{{.State.Health.Status}}' property-finder-db 2>/dev/null)" = "healthy" ]; do
   sleep 1
 done
 

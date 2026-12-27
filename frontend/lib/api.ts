@@ -1,4 +1,4 @@
-// Typed client for the ClaimPilot API.
+// Typed client for the Unclaimed Property Finder API.
 
 const API_BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 

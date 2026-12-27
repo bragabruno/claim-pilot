@@ -8,7 +8,7 @@ demo:
 dev:
 	docker compose up -d db
 	@echo "Waiting for Postgres to be healthy..."
-	@until [ "$$(docker inspect -f '{{.State.Health.Status}}' claimpilot-db)" = "healthy" ]; do sleep 1; done
+	@until [ "$$(docker inspect -f '{{.State.Health.Status}}' property-finder-db)" = "healthy" ]; do sleep 1; done
 	@echo "db is healthy."
 
 down:

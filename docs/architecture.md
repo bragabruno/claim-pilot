@@ -1,4 +1,4 @@
-# ClaimPilot — Architecture diagrams
+# Unclaimed Property Finder — Architecture diagrams
 
 > **Demonstration system. Synthetic data. Not legal advice.**
 >

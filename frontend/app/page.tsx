@@ -8,7 +8,7 @@ export default function Home() {
           State-aware unclaimed-property claim automation
         </h1>
         <p className="max-w-2xl text-slate-600">
-          ClaimPilot matches a claimant to <em>escheated</em> property and produces the correct,
+          Unclaimed Property Finder matches a claimant to <em>escheated</em> property and produces the correct,
           state-specific document checklist — grounded in retrieved state rules, with citations and
           a visible human-review guardrail.
         </p>

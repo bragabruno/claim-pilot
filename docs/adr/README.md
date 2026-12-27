@@ -1,6 +1,6 @@
 # Architecture Decision Records
 
-These ADRs capture the key decisions behind ClaimPilot. Format: Nygard
+These ADRs capture the key decisions behind Unclaimed Property Finder. Format: Nygard
 (Title · Status · Context · Decision · Consequences).
 
 | ADR | Decision |

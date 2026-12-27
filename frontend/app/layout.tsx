@@ -3,7 +3,7 @@ import Link from "next/link";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ClaimPilot — state-aware claim automation (demo)",
+  title: "Unclaimed Property Finder — state-aware claim automation (demo)",
   description: "Demonstration system. Synthetic data. Not legal advice.",
 };
 
